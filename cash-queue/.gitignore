@@ -1,0 +1,7 @@
+uploads/receipts/*
+!uploads/receipts/.gitkeep
+config/database.local.php
+.env
+.vscode/
+*.log
+Thumbs.db
